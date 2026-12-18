@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+*.blend[0-9]*
+/Qingming-0.6-Skills/*-output/
+/Qingming-0.6-Skills/my-*/
+/Qingming-0.6-Skills/original/
+/Qingming-0.6-Skills/quieter/
+/Qingming-0.6-Skills/willow/
+/Qingming-0.6-Skills/nine-scenes/
+/Qingming-0.6-Skills/soft/

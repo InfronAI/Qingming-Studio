@@ -1,0 +1,8 @@
+# Preserve the exact bytes checked by run.py on every platform.
+Qingming-0.6-Skills/** -text
+Reels/** -text
+*.mp4 binary
+*.m4a binary
+*.wav binary
+*.jpg binary
+*.otf binary
